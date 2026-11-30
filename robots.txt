@@ -1,0 +1,31 @@
+# 월급탐정 — robots.txt
+# 목적: ① 검색엔진에 전체 공개 ② 애드센스 심사·광고 크롤러(Mediapartners-Google) 차단 방지
+# 주의: 크롤러를 막으면 애드센스 심사에서 불리합니다. Disallow 규칙을 추가하지 마세요.
+
+User-agent: *
+Allow: /
+
+# Google 검색
+User-agent: Googlebot
+Allow: /
+
+# Google 애드센스 광고 심사·게재 크롤러
+User-agent: Mediapartners-Google
+Allow: /
+
+# Google Ads(랜딩페이지 검증) 크롤러
+User-agent: AdsBot-Google
+Allow: /
+
+# ── 주소 ───────────────────────────────────────────────
+# 확정 주소: https://monpick.github.io/salary-benefit-calculator/
+# (GitHub 아이디 monpick, 저장소 salary-benefit-calculator. 아이디·저장소 이름을 바꿀 때만 아래를 고칩니다.)
+# sitemap.xml 의 <loc> 과 같은 주소여야 합니다.
+Sitemap: https://monpick.github.io/salary-benefit-calculator/sitemap.xml
+#
+# 참고: GitHub Pages '프로젝트 페이지'(아이디.github.io/저장소/)로 배포하면
+#       이 파일은 /저장소/robots.txt 로 열립니다. 검색엔진은 도메인 루트의
+#       /robots.txt 만 읽으므로 그 경우 이 파일은 적용되지 않습니다.
+#       다만 여기에는 차단 규칙이 없어 색인에 손해가 없고,
+#       Search Console 에 sitemap.xml 을 직접 제출하면 됩니다.
+#       사용자 페이지(아이디.github.io)나 개인 도메인을 쓰면 정상 적용됩니다.
