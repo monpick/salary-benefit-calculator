@@ -2655,7 +2655,7 @@ gtag('config', 'G-3ND611MRX6');
   /* ---------- 초당 월급 (재미로 보는 라이브 보드) ---------- */
   var PP_HOURS = 209;   /* 소정근로월 209시간 = 주 40시간 · 하루 8시간 */
   var pp = {
-    rateSecond: 0, banked: 0, running: false, raf: 0, last: 0,
+    rateSecond: 0, banked: 0, running: false, raf: 0, last: 0, acc: 0,
     miles: [], hit: {}, tease: 0, teaseTimer: 0,
     goalLabel: '', goalLeft: '', barPct: ''
   };
@@ -2728,8 +2728,13 @@ gtag('config', 'G-3ND611MRX6');
     if (!pp.running) return;
     var dt = pp.last ? (ts - pp.last) / 1000 : 0;
     pp.last = ts;
-    if (dt > 0) pp.banked += Math.min(dt, 0.5) * pp.rateSecond;
-    ppPaint();
+    if (dt > 0) {
+      var step = Math.min(dt, 0.5);
+      pp.banked += step * pp.rateSecond;
+      pp.acc += step;
+    }
+    /* 화면 갱신은 초당 10번이면 충분해요 — 금액은 프레임마다 정확히 쌓입니다 */
+    if (pp.acc >= 0.1) { pp.acc = 0; ppPaint(); }
     pp.raf = window.requestAnimationFrame(ppFrame);
   }
 
@@ -2739,6 +2744,7 @@ gtag('config', 'G-3ND611MRX6');
     pp.running = !!on;
     if (pp.running) {
       pp.last = 0;
+      pp.acc = 0;
       if (!pp.raf) pp.raf = window.requestAnimationFrame(ppFrame);
     } else {
       if (pp.raf) window.cancelAnimationFrame(pp.raf);
