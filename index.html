@@ -670,6 +670,86 @@ input[type="range"]::-moz-range-thumb {
   border-radius: 16px; font-size: 12px; color: var(--text-3); margin-top: 9px;
 }
 
+/* ---------- 초당 월급 (재미로 보는 카운터) ---------- */
+.perpay { margin-top: 14px; }
+.perpay h2 { display: flex; align-items: center; gap: 6px; }
+.perpay-icon { width: 15px; height: 15px; color: var(--blue); }
+.perpay-tag {
+  font-size: 9px; font-weight: 800; letter-spacing: -0.01em;
+  color: var(--mint); background: var(--mint-weak);
+  border-radius: 999px; padding: 2px 6px;
+}
+.perpay-units { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.perpay-unit { background: var(--surface-2); border-radius: 12px; padding: 9px 10px 10px; min-width: 0; }
+.perpay-unit span { display: block; font-size: 10px; font-weight: 700; color: var(--text-3); }
+.perpay-unit strong {
+  display: block; margin-top: 3px; font-size: 15px; font-weight: 800;
+  letter-spacing: -0.025em; font-variant-numeric: tabular-nums; white-space: nowrap;
+  overflow: hidden; text-overflow: ellipsis;
+}
+.perpay-live {
+  position: relative; overflow: hidden;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  margin-top: 8px; padding: 13px 14px; border-radius: 16px;
+  background: linear-gradient(135deg, #06301F 0%, #0A5C3C 100%);
+  color: #fff;
+}
+.perpay-live::after {
+  content: ""; position: absolute; right: -46px; bottom: -78px;
+  width: 160px; height: 160px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(140, 242, 196, 0.26), transparent 70%);
+  pointer-events: none;
+}
+.perpay-live-main { min-width: 0; flex: 1 1 auto; }
+.perpay-live-label { display: block; font-size: 10.5px; font-weight: 600; color: rgba(255, 255, 255, 0.70); }
+.perpay-count {
+  display: block; margin-top: 1px;
+  font-size: clamp(20px, 3.2vw, 26px); font-weight: 800;
+  letter-spacing: -0.035em; font-variant-numeric: tabular-nums;
+  color: #8CF2C4; white-space: nowrap;
+}
+.perpay-cur {
+  font-size: 0.62em; font-weight: 800; letter-spacing: 0;
+  color: rgba(140, 242, 196, 0.72); margin-right: 5px; vertical-align: 2px;
+}
+.perpay-live.is-running .perpay-live-label::before {
+  content: ""; display: inline-block;
+  width: 5px; height: 5px; border-radius: 50%; margin-right: 5px;
+  background: #8CF2C4; vertical-align: 1px;
+  animation: ppPulse 1.4s ease-in-out infinite;
+}
+@keyframes ppPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+@media (prefers-reduced-motion: reduce) {
+  .perpay-live.is-running .perpay-live-label::before { animation: none; }
+}
+.perpay-actions { display: flex; gap: 5px; flex: none; position: relative; z-index: 1; margin-left: auto; }
+.perpay-btn {
+  height: 34px; padding: 0 13px; border-radius: 10px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.24); background: rgba(255, 255, 255, 0.10);
+  color: #fff; font: inherit; font-size: 11.5px; font-weight: 700;
+  white-space: nowrap; transition: background 0.15s, transform 0.1s;
+}
+.perpay-btn:hover { background: rgba(255, 255, 255, 0.19); }
+.perpay-btn:active { transform: scale(0.97); }
+.perpay-btn.is-primary { background: #8CF2C4; border-color: #8CF2C4; color: #06301F; }
+.perpay-btn.is-primary:hover { background: #A6F7D4; }
+.perpay-miles { list-style: none; margin-top: 10px; }
+.perpay-mile {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 10px;
+  padding: 7px 0; border-top: 1px dashed var(--line);
+  font-size: 11.5px; color: var(--text-2);
+}
+.perpay-mile:first-child { border-top: 0; padding-top: 2px; }
+.perpay-mile i {
+  font-style: normal; margin-right: 5px;
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+}
+.perpay-mile b { color: var(--text); font-weight: 700; }
+.perpay-time { flex: none; font-weight: 800; color: var(--mint); font-variant-numeric: tabular-nums; }
+.perpay-note { font-size: 10.5px; color: var(--text-3); line-height: 1.6; margin-top: 9px; }
+.perpay-note b { color: var(--text-2); font-weight: 700; }
+
 /* ---------- Total ---------- */
 .total-card {
   position: relative; overflow: hidden;
@@ -979,7 +1059,9 @@ body.modal-open { overflow: hidden; }
   .s-tax { background: #FFB020 !important; }
   .site-header, .hero, .ad-slot, .input-column, .actions, .ad-native,
   .site-footer, .info, .mobile-bar, .toast, .filter-tabs, .text-btn,
-  .example-note, .skip-link, .modal { display: none !important; }
+  .example-note, .skip-link, .modal, .perpay-live { display: none !important; }
+  .perpay-units { gap: 4px; }
+  .perpay-mile { padding: 4px 0; }
   .layout { display: block; width: 100%; padding: 0; }
   .result-column { width: 100%; }
   .print-only { display: block !important; margin-bottom: 10px; }
@@ -1194,6 +1276,12 @@ gtag('config', 'G-3ND611MRX6');
     <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"></path>
     <path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"></path>
     <path d="M8 7h8M8 10.5h6"></path>
+  </symbol>
+  <symbol id="i-timer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="13.5" r="7.5"></circle>
+    <path d="M12 9.8v3.9l2.6 1.6"></path>
+    <path d="M9.5 2.2h5"></path>
+    <path d="M12 2.2v1.6"></path>
   </symbol>
   <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
     <path d="m5 12.5 4.5 4.5L19 7"></path>
@@ -1424,6 +1512,43 @@ gtag('config', 'G-3ND611MRX6');
           <div><span>연간 실수령</span><strong id="annualNet">3,268만원</strong></div>
           <div><span>연간 절세·혜택</span><strong class="mint" id="heroBenefit">+89만원</strong></div>
         </div>
+      </section>
+
+      <section class="card perpay" id="perpay" aria-labelledby="perpayTitle">
+        <div class="card-head">
+          <div>
+            <h2 id="perpayTitle">
+              <svg class="perpay-icon" aria-hidden="true"><use href="#i-timer"></use></svg>
+              초당 월급<span class="perpay-tag">재미로</span>
+            </h2>
+            <p>일하는 동안 1초마다 쌓이는 내 실수령액</p>
+          </div>
+        </div>
+
+        <div class="perpay-units">
+          <div class="perpay-unit"><span>1초</span><strong id="ppSecond">3.62원</strong></div>
+          <div class="perpay-unit"><span>1분</span><strong id="ppMinute">217원</strong></div>
+          <div class="perpay-unit"><span>1시간</span><strong id="ppHour">13,030원</strong></div>
+        </div>
+
+        <div class="perpay-live" id="ppLive">
+          <div class="perpay-live-main">
+            <span class="perpay-live-label">지금까지 번 돈</span>
+            <strong class="perpay-count"><span class="perpay-cur" aria-hidden="true">+₩</span><span id="ppCount">0.00</span></strong>
+          </div>
+          <div class="perpay-actions">
+            <button class="perpay-btn is-primary" id="ppToggle" type="button" aria-pressed="false">시작</button>
+            <button class="perpay-btn" id="ppReset" type="button">초기화</button>
+          </div>
+        </div>
+
+        <ul class="perpay-miles" aria-label="이만큼 일하면 살 수 있는 것">
+          <li class="perpay-mile" data-price="3500" data-label="김밥 한 줄"><span><i aria-hidden="true">🍙</i>김밥 한 줄 <b>3,500원</b></span><span class="perpay-time">약 16분</span></li>
+          <li class="perpay-mile" data-price="4500" data-label="아메리카노 한 잔"><span><i aria-hidden="true">☕</i>아메리카노 한 잔 <b>4,500원</b></span><span class="perpay-time">약 21분</span></li>
+          <li class="perpay-mile" data-price="23000" data-label="치킨 한 마리"><span><i aria-hidden="true">🍗</i>치킨 한 마리 <b>23,000원</b></span><span class="perpay-time">약 1시간 46분</span></li>
+        </ul>
+
+        <p class="perpay-note">소정근로월 <b>209시간</b>(주 40시간·하루 8시간) 기준으로 월 실수령액을 나눈 값이에요. 실제 근무일·근무시간·수당에 따라 달라집니다. 물가도 대략적인 값이에요.</p>
       </section>
 
       <section class="card" aria-labelledby="receiptTitle">
@@ -2470,6 +2595,102 @@ gtag('config', 'G-3ND611MRX6');
   }
 
   /* ---------- render ---------- */
+  /* ---------- 초당 월급 (재미로 보는 카운터) ---------- */
+  var PP_HOURS = 209;   /* 소정근로월 209시간 = 주 40시간 · 하루 8시간 */
+  var pp = { rateSecond: 0, banked: 0, running: false, raf: 0, last: 0, miles: [], hit: {} };
+
+  function ppMoney(v) {
+    v = Math.max(0, v);
+    var whole = Math.floor(v);
+    var cents = Math.floor((v - whole) * 100);
+    return whole.toLocaleString('ko-KR') + '.' + (cents < 10 ? '0' : '') + cents;
+  }
+
+  function ppDuration(sec) {
+    if (!isFinite(sec) || sec <= 0) return '—';
+    if (sec < 60) return '약 ' + Math.max(1, Math.round(sec)) + '초';
+    if (sec < 3600) return '약 ' + Math.max(1, Math.round(sec / 60)) + '분';
+    var h = Math.floor(sec / 3600);
+    var m = Math.round((sec % 3600) / 60);
+    if (m === 60) { h += 1; m = 0; }
+    return '약 ' + h + '시간' + (m ? ' ' + m + '분' : '');
+  }
+
+  function ppPaint() {
+    var el = $('ppCount');
+    if (el) el.textContent = ppMoney(pp.banked);
+    if (!pp.running) return;
+    /* 마일스톤을 처음 넘는 순간에만 살짝 알려줍니다 */
+    var reached = null;
+    for (var i = 0; i < pp.miles.length; i++) {
+      var m = pp.miles[i];
+      if (!pp.hit[m.price] && pp.banked >= m.price) {
+        pp.hit[m.price] = true;
+        reached = m;
+      }
+    }
+    if (reached) toast(reached.label + ' 값(' + nf(reached.price) + '원) 벌었어요!');
+  }
+
+  function ppFrame(ts) {
+    if (!pp.running) return;
+    var dt = pp.last ? (ts - pp.last) / 1000 : 0;
+    pp.last = ts;
+    if (dt > 0) pp.banked += Math.min(dt, 0.5) * pp.rateSecond;
+    ppPaint();
+    pp.raf = window.requestAnimationFrame(ppFrame);
+  }
+
+  function ppSetRunning(on) {
+    var btn = $('ppToggle');
+    var box = $('ppLive');
+    pp.running = !!on;
+    if (pp.running) {
+      pp.last = 0;
+      if (!pp.raf) pp.raf = window.requestAnimationFrame(ppFrame);
+    } else {
+      if (pp.raf) window.cancelAnimationFrame(pp.raf);
+      pp.raf = 0;
+      ppPaint();
+    }
+    if (box) box.classList.toggle('is-running', pp.running);
+    if (btn) {
+      btn.textContent = pp.running ? '일시정지' : (pp.banked > 0 ? '이어서' : '시작');
+      btn.classList.toggle('is-primary', !pp.running);
+      btn.setAttribute('aria-pressed', pp.running ? 'true' : 'false');
+    }
+  }
+
+  function syncPerPay(r) {
+    var netMonthly = r ? Math.max(0, r.netMonthly) : 0;
+    var hourly = netMonthly / PP_HOURS;
+    pp.rateSecond = Math.max(0, hourly / 3600);
+    setText('ppSecond', pp.rateSecond > 0 ? pp.rateSecond.toFixed(2) + '원' : '0원');
+    setText('ppMinute', hourly > 0 ? Math.round(hourly / 60).toLocaleString('ko-KR') + '원' : '0원');
+    setText('ppHour', hourly > 0 ? Math.round(hourly).toLocaleString('ko-KR') + '원' : '0원');
+    $$('#perpay .perpay-mile').forEach(function (li) {
+      var price = Number(li.getAttribute('data-price')) || 0;
+      var el = li.querySelector('.perpay-time');
+      if (el) el.textContent = pp.rateSecond > 0 ? ppDuration(price / pp.rateSecond) : '—';
+    });
+    ppPaint();
+  }
+
+  function initPerPay() {
+    var toggle = $('ppToggle');
+    var reset = $('ppReset');
+    pp.miles = $$('#perpay .perpay-mile').map(function (li) {
+      return { price: Number(li.getAttribute('data-price')) || 0, label: li.getAttribute('data-label') || '' };
+    });
+    if (toggle) toggle.addEventListener('click', function () { ppSetRunning(!pp.running); });
+    if (reset) reset.addEventListener('click', function () {
+      pp.banked = 0;
+      pp.hit = {};
+      ppSetRunning(false);
+    });
+    ppPaint();
+  }
+
   function render(r) {
     current = r;
 
@@ -2660,6 +2881,9 @@ gtag('config', 'G-3ND611MRX6');
         tc.appendChild(s);
       });
     }
+
+    /* 초당 월급 카운터: 입력에 따라 초·분·시당 금액이 같이 바뀝니다 */
+    syncPerPay(r);
 
     /* live status for screen readers */
     clearTimeout(liveTimer);
@@ -2917,6 +3141,8 @@ gtag('config', 'G-3ND611MRX6');
 
     var printBtn = $('printBtn');
     if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
+    initPerPay();
 
     /* ---------- 개인정보처리방침 모달 ---------- */
     var privacyModal = $('privacyModal');
