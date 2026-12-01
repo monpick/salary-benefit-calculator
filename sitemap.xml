@@ -2,7 +2,7 @@
 <!--
   월급탐정 sitemap.xml (2026.12.01 갱신)
   주소: https://monpick.github.io/salary-benefit-calculator/
-  페이지: 계산기 1 + 가이드 6 + 가이드 목록 + 소개 + 개인정보처리방침 = 10개
+  페이지: 계산기 1 + 가이드 9 + 가이드 목록 + 소개 + 개인정보처리방침 = 13개
   ─ 배포 후 할 일 ────────────────────────────────────────────────
   1) 주소(아이디·저장소 이름)를 바꿀 때만 <loc>·<image:loc>를 같이 고칩니다.
      (각 HTML의 canonical·og:url·og:image, robots.txt의 Sitemap 줄도 같게)
@@ -86,6 +86,36 @@
     <image:image>
       <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-naeil.png</image:loc>
       <image:title>국민내일배움카드 발급 조건과 사용법</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guide/year-end-tax.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-yearend.png</image:loc>
+      <image:title>2026년 귀속 연말정산 공제와 환급 계산</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guide/severance-pay.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-severance.png</image:loc>
+      <image:title>2026년 퇴직금 계산과 퇴직소득세·IRP</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guide/unemployment-benefit.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-unemploy.png</image:loc>
+      <image:title>2026년 실업급여 조건과 지급액 상·하한</image:title>
     </image:image>
   </url>
   <url>
