@@ -1127,6 +1127,14 @@ body.modal-open { overflow: hidden; }
   ]
 }
 </script>
+<!-- Google Analytics 4 (방문 통계). 측정 ID를 바꾸면 privacy.html 6항도 함께 고칩니다. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3ND611MRX6"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-3ND611MRX6');
+</script>
 </head>
 <body>
 <a class="skip-link" href="#calc">계산기로 바로 가기</a>
@@ -1838,7 +1846,7 @@ body.modal-open { overflow: hidden; }
       <a class="link-btn" href="./about.html#contact">문의</a>
     </div>
     <noscript>
-      <p class="disclaimer"><b>개인정보처리방침 요약(JavaScript가 꺼진 상태)</b> — 이 사이트는 회원가입과 개인정보 수집이 없고, 입력값을 서버로 보내지 않아 브라우저 안에서만 계산합니다. 브라우저에는 다크 모드 설정만 저장하며, 사이트가 직접 쓰는 쿠키는 없습니다. 향후 Google AdSense 등 제3자 광고가 게재되면 그 사업자가 쿠키(DoubleClick DART 등)를 사용해 맞춤 광고를 표시할 수 있고, 맞춤 광고는 Google 광고 설정(adssettings.google.com)에서 끌 수 있습니다. 문의: monpick.contact@gmail.com</p>
+      <p class="disclaimer"><b>개인정보처리방침 요약(JavaScript가 꺼진 상태)</b> — 이 사이트는 회원가입과 개인정보 수집이 없고, 입력값을 서버로 보내지 않아 브라우저 안에서만 계산합니다. 브라우저에는 다크 모드 설정과 방문 통계 쿠키(_ga, _ga_3ND611MRX6, Google Analytics)만 저장하며, 계산기에 입력한 값은 통계에서 가려집니다. 향후 Google AdSense 등 제3자 광고가 게재되면 그 사업자가 쿠키(DoubleClick DART 등)를 사용해 맞춤 광고를 표시할 수 있고, 맞춤 광고는 Google 광고 설정(adssettings.google.com)에서 끌 수 있습니다. 문의: monpick.contact@gmail.com</p>
     </noscript>
   </div>
 </footer>
@@ -1851,13 +1859,13 @@ body.modal-open { overflow: hidden; }
     <div class="modal-head">
       <div>
         <h2 id="privacyTitle">개인정보처리방침</h2>
-        <p>월급탐정 · 시행일 2026년 11월 30일</p>
+        <p>월급탐정 · 시행일 2026년 12월 1일</p>
       </div>
       <button class="modal-close" type="button" data-privacy-close aria-label="개인정보처리방침 닫기">×</button>
     </div>
     <div class="modal-body">
       <div class="modal-summary">
-        <p><b>한줄 요약:</b> 회원가입이 없고, 입력한 급여·나이 같은 값은 <b>서버로 보내지 않고 브라우저 안에서만</b> 계산합니다. 다만 링크를 공유하면 그 값이 주소에 담겨 상대방에게 보일 수 있고, 향후 Google AdSense 등 제3자 광고가 게재되면 그 사업자가 쿠키를 사용할 수 있습니다.</p>
+        <p><b>한줄 요약:</b> 회원가입이 없고, 입력한 급여·나이 같은 값은 <b>서버로 보내지 않고 브라우저 안에서만</b> 계산합니다. 어떤 글로 몇 명이 들어오는지 보기 위한 <b>방문 통계(Google Analytics)</b>만 쿠키로 수집하며, 주소에 담긴 입력값은 통계에서 가려집니다. 링크를 공유하면 그 값이 주소에 담겨 상대방에게 보일 수 있고, 향후 Google AdSense 등 제3자 광고가 게재되면 그 사업자가 쿠키를 사용할 수 있습니다.</p>
       </div>
 
       <h3>1. 수집하는 개인정보</h3>
@@ -1875,8 +1883,8 @@ body.modal-open { overflow: hidden; }
       </ul>
 
       <h3>4. 브라우저에 저장되는 정보와 쿠키</h3>
-      <p>사이트가 기기에 저장하는 것은 <b>다크 모드 설정 1개</b>(브라우저 저장소의 <code>wolgeup-theme</code>)뿐입니다. 이 값은 개인을 식별하지 않으며, 브라우저 설정에서 사이트 데이터를 삭제하면 함께 지워집니다.</p>
-      <p>사이트가 직접 설정하는 <b>쿠키는 없습니다.</b> 아래 5항의 제3자 광고가 게재되면 광고 사업자가 설정하는 쿠키가 생길 수 있습니다.</p>
+      <p>사이트가 기기에 저장하는 것은 <b>다크 모드 설정 1개</b>(브라우저 저장소의 <code>wolgeup-theme</code>)와 <b>방문 통계 쿠키</b>(아래 6항의 <code>_ga</code>, <code>_ga_3ND611MRX6</code>)입니다. 다크 모드 설정은 개인을 식별하지 않으며 브라우저 설정에서 사이트 데이터를 삭제하면 함께 지워집니다.</p>
+      <p>그 밖에 사이트가 직접 설정하는 쿠키는 없습니다. 5항의 제3자 광고가 게재되면 광고 사업자가 설정하는 쿠키가 생길 수 있습니다.</p>
 
       <h3>5. 제3자 광고와 쿠키 (Google AdSense 등)</h3>
       <ul>
@@ -1888,18 +1896,28 @@ body.modal-open { overflow: hidden; }
         <li>광고를 게재하게 되면 그 사실과 쿠키 사용·거부 방법을 이 방침에 먼저 반영하고, 동의가 필요한 지역(EU·영국 등) 방문자에게는 광고 표시 전에 동의를 받는 절차를 둡니다.</li>
       </ul>
 
-      <h3>6. 호스팅과 접속 기록</h3>
+      <h3>6. 방문 통계 (Google Analytics)</h3>
+      <ul>
+        <li>어떤 글로 들어오는지, 얼마나 많은 사람이 방문하는지 알아보기 위해 <b>Google 애널리틱스 4</b>(측정 ID <code>G-3ND611MRX6</code>)를 사용합니다. 집계 결과는 운영자만 볼 수 있습니다.</li>
+        <li><b>수집 항목:</b> 방문한 페이지 주소, 접속 시각, 브라우저·기기·화면 크기, 유입 경로(검색·SNS·직접 방문), 대략적인 지역(IP 기반). <b>이름·연락처와 계산기 입력값은 수집하지 않습니다.</b></li>
+        <li>주소 뒤에 붙는 입력값(<code>s</code> 급여, <code>age</code> 나이, <code>dep</code> 부양가족, <code>hh</code> 가구, <code>meal</code> 식대, <code>rent</code> 월세, <code>sme</code> 중소기업, <code>tr</code> 교통)은 애널리틱스의 <b>데이터 수정</b> 기능으로 ‘(수정됨)’으로 바뀌어 기록됩니다.</li>
+        <li><b>쿠키:</b> <code>_ga</code>, <code>_ga_3ND611MRX6</code>(방문자 구분용, 2년 유지). 상세 데이터는 애널리틱스 보관 설정(2개월)이 지나면 집계에서 제외됩니다.</li>
+        <li><b>거부:</b> 브라우저에서 이 사이트의 쿠키를 삭제하거나 <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google 애널리틱스 차단 브라우저 부가기능</a>을 설치하면 수집되지 않습니다. 쿠키를 막아도 계산 기능은 똑같이 작동합니다.</li>
+        <li>통계 처리는 Google LLC가 맡으며 Google의 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">개인정보처리방침</a>에 따릅니다.</li>
+      </ul>
+
+      <h3>7. 호스팅과 접속 기록</h3>
       <p>이 사이트는 <b>GitHub Pages</b>의 정적 호스팅으로 열립니다. 접속할 때 IP 주소·브라우저 정보·요청 시각 같은 접속 기록이 GitHub에 의해 처리될 수 있고, 이에는 GitHub의 개인정보처리방침이 적용됩니다. 운영자는 별도의 서버 로그를 수집하거나 보관하지 않습니다.</p>
 
-      <h3>7. 이용자의 권리</h3>
+      <h3>8. 이용자의 권리</h3>
       <p>운영자가 보관하는 개인정보가 없어 열람·정정·삭제를 요구할 대상 자체가 제한적입니다. 그래도 사이트 운영 중 남은 기록이나 문의 내용에 관한 요청은 아래 문의처로 보내 주시면 확인 후 처리해 드립니다. 이 사이트는 <b>만 14세 미만 아동을 대상으로 하지 않습니다.</b></p>
 
-      <h3>8. 방침의 변경</h3>
+      <h3>9. 방침의 변경</h3>
       <p>내용이 바뀌면 이 창에 바꾼 내용과 시행일을 함께 게시합니다. 광고 도입이나 기능 추가로 처리 방식이 달라지는 경우에는 미리 반영합니다.</p>
 
-      <h3>9. 문의처</h3>
+      <h3>10. 문의처</h3>
       <p>개인정보 처리에 관한 문의·요청: <a href="mailto:monpick.contact@gmail.com">monpick.contact@gmail.com</a><br>운영: 월급탐정 (사업자등록 없이 개인이 운영하는 무료 정보 제공 사이트)</p>
-      <p class="modal-meta">공고일 및 시행일 2026년 11월 30일 · 버전 1.0</p>
+      <p class="modal-meta">공고일 및 시행일 2026년 12월 1일 · 버전 1.1 (방문 통계 도입)</p>
       <p><a class="link-btn" href="./privacy.html">개인정보처리방침 전체 페이지로 보기 →</a></p>
     </div>
   </div>

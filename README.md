@@ -35,6 +35,16 @@
 | `preview-dark.png` | 계산기 다크 모드 전체 화면 |
 | `preview-print.pdf` | 인쇄/PDF 저장 결과(A4) |
 
+## 방문 통계 (Google Analytics 4)
+
+- 13개 HTML 전부 `<head>` 끝에 GA4 gtag 스니펫을 넣었습니다. 측정 ID **`G-3ND611MRX6`**
+  (계정 `월급탐정` / 속성 ID 566491611 / 웹 스트림 `월급탐정 웹사이트`·스트림 ID 16454743188,
+  시간대 대한민국·통화 KRW). 통계는 운영자 계정에서만 볼 수 있습니다.
+- 주소에 실리는 계산 입력값(`s`, `age`, `dep`, `hh`, `meal`, `rent`, `sme`, `tr`)은
+  애널리틱스 **데이터 수정 → URL 쿼리 매개변수**(8개)로 `(수정됨)` 처리됩니다.
+- 스니펫을 바꿀 때: `work/guide-site/build.py`의 `GA_ID` → `python3 build.py`,
+  그리고 `index.html`(손으로 관리)과 `privacy.html` 6항을 함께 고칩니다.
+
 ## 2026.12 보강 내용 (광고주·심사 기준)
 
 | 요건 | 구현 |
