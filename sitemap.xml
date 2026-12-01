@@ -1,27 +1,103 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  월급탐정 sitemap.xml
-  확정 주소: https://monpick.github.io/salary-benefit-calculator/
+  월급탐정 sitemap.xml (2026.12.01 갱신)
+  주소: https://monpick.github.io/salary-benefit-calculator/
+  페이지: 계산기 1 + 가이드 6 + 가이드 목록 + 소개 + 개인정보처리방침 = 10개
   ─ 배포 후 할 일 ────────────────────────────────────────────────
-  1) 아이디·저장소 이름을 바꿀 때만 <loc>·<image:loc> 를 같이 고칩니다.
-     (index.html 의 canonical·og:url·og:image, robots.txt 의 Sitemap 줄도 같게)
-  2) <lastmod> 를 마지막 수정일로 바꿉니다 (형식: YYYY-MM-DD).
+  1) 주소(아이디·저장소 이름)를 바꿀 때만 <loc>·<image:loc>를 같이 고칩니다.
+     (각 HTML의 canonical·og:url·og:image, robots.txt의 Sitemap 줄도 같게)
+  2) 페이지를 추가하면 <url>을 하나 더 넣고 <lastmod>를 갱신합니다.
   3) Google Search Console > Sitemaps 에서 이 파일 주소를 제출합니다:
      https://monpick.github.io/salary-benefit-calculator/sitemap.xml
-     · Search Console '속성'은 저장소가 아니라 사이트 단위로 등록합니다.
-       프로젝트 페이지라면 'URL 접두어' 방식으로 전체 주소를 등록하세요.
-  페이지가 한 장뿐이라 <url> 도 하나입니다. 페이지를 추가하면 <url> 을 하나씩 늘립니다.
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://monpick.github.io/salary-benefit-calculator/og-cover.png</image:loc>
       <image:title>월급탐정 2026 실수령·절세·지원금 계산기</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guides.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guide/2026-net-pay.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-net-pay.png</image:loc>
+      <image:title>2026년 4대보험 요율과 실수령액 계산 구조</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guide/sme-youth-tax.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-sme-tax.png</image:loc>
+      <image:title>중소기업 청년 소득세 감면 90% 조건과 신청</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guide/rent-tax-credit.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-rent-tax.png</image:loc>
+      <image:title>2026년 월세 세액공제 조건·한도·서류</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guide/k-pass.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-kpass.png</image:loc>
+      <image:title>2026년 K-패스(모두의카드) 환급률과 계산</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guide/eitc.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-eitc.png</image:loc>
+      <image:title>2026년 근로장려금 신청 기준과 지급액</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guide/naeil-card.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-naeil.png</image:loc>
+      <image:title>국민내일배움카드 발급 조건과 사용법</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/about.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/privacy.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>
