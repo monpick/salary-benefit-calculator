@@ -63,16 +63,18 @@
 
 ### 광고 코드 넣는 자리
 
-승인 후 아래 슬롯 안의 자리 표시 문구를 `<ins class="adsbygoogle" ...></ins>`로 바꾸고 `(adsbygoogle = window.adsbygoogle || []).push({});`를 추가합니다.
+2026-12-02 애드센스 가입·사이트 소유 확인·심사 신청을 마쳤습니다(게시자 ID `ca-pub-3729228482563211`, 승인 대기 "준비 중").
 
-- `index.html`: 결과 하단 `aside.ad-reserve`, 가이드 섹션 하단 `aside.ad-reserve`
-- `guide/*.html`, `guides.html`: `aside.ad-slot` 2곳(중간·하단)
-
-`ads.txt`는 승인 뒤 저장소 루트에 만듭니다.
+- **이미 반영됨**: 13개 페이지 `<head>`에 `google-adsense-account` 메타 태그와 `adsbygoogle.js` 스크립트(사이트 소유 확인용). 승인 전에는 광고가 표시되지 않습니다.
+- **ads.txt**: 이 저장소가 아니라 대문 저장소 `monpick/monpick.github.io` 루트에 있습니다(애드센스 사이트 단위가 `https://monpick.github.io`이기 때문). 내용은 아래 한 줄.
 
 ```
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-3729228482563211, DIRECT, f08c47fec0942fa0
 ```
+
+- **승인 후 할 일**: 애드센스 → 광고 → 디스플레이 광고에서 광고 단위를 만들고, 아래 슬롯 안의 자리 표시 문구를 `<ins class="adsbygoogle" ...></ins>`로 바꾼 뒤 `(adsbygoogle = window.adsbygoogle || []).push({});`를 추가합니다.
+  - `index.html`: 결과 하단 `aside.ad-reserve`, 가이드 섹션 하단 `aside.ad-reserve`
+  - `guide/*.html`, `guides.html`: `aside.ad-slot` 2곳(중간·하단)
 
 ## 주요 기능
 
