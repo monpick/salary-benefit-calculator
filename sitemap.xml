@@ -1,17 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-  월급탐정 sitemap.xml (2026.12.08 갱신)
-  주소: https://monpick.github.io/salary-benefit-calculator/
-  페이지: 계산기 1 + 가이드 13 + 가이드 목록 + 소개 + 개인정보처리방침 = 17개
-  ─ 배포 후 할 일 ────────────────────────────────────────────────
-  1) 주소(아이디·저장소 이름)를 바꿀 때만 <loc>·<image:loc>를 같이 고칩니다.
-     (각 HTML의 canonical·og:url·og:image, robots.txt의 Sitemap 줄도 같게)
-  2) 페이지를 추가하면 <url>을 하나 더 넣고 <lastmod>를 갱신합니다.
-  3) Google Search Console > Sitemaps 에서 이 파일 주소를 제출합니다:
-     https://monpick.github.io/salary-benefit-calculator/sitemap.xml
--->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/</loc>
     <lastmod>2026-12-08</lastmod>
