@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  월급탐정 sitemap.xml (2026.12.03 갱신)
+  월급탐정 sitemap.xml (2026.12.08 갱신)
   주소: https://monpick.github.io/salary-benefit-calculator/
-  페이지: 계산기 1 + 가이드 12 + 가이드 목록 + 소개 + 개인정보처리방침 = 16개
+  페이지: 계산기 1 + 가이드 13 + 가이드 목록 + 소개 + 개인정보처리방침 = 17개
   ─ 배포 후 할 일 ────────────────────────────────────────────────
   1) 주소(아이디·저장소 이름)를 바꿀 때만 <loc>·<image:loc>를 같이 고칩니다.
      (각 HTML의 canonical·og:url·og:image, robots.txt의 Sitemap 줄도 같게)
@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/guides.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -146,6 +146,16 @@
     <image:image>
       <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-unemploy.png</image:loc>
       <image:title>2026년 실업급여 조건과 지급액 상·하한</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guide/youth-future-savings-2026.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-youth-savings.png</image:loc>
+      <image:title>청년미래적금 3년 만기 수령액 — 월 50만원이면 2,110만원</image:title>
     </image:image>
   </url>
   <url>
