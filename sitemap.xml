@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/guides.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -158,7 +158,7 @@
   </url>
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/guide/annual-leave-pay-2026.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -180,12 +180,22 @@
   </url>
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/guide/weekly-holiday-pay-2026.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-weekly-holiday.png</image:loc>
       <image:title>주휴수당 계산 2026 — 주 15시간이면 매주 3만 960원</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guide/freelancer-33-refund-2026.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-freelancer-33.png</image:loc>
+      <image:title>프리랜서 3.3% 환급 계산 — 수입 3,000만원이면 45만 5,180원</image:title>
     </image:image>
   </url>
 </urlset>
