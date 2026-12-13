@@ -198,4 +198,14 @@
       <image:title>프리랜서 3.3% 환급 계산 — 수입 3,000만원이면 45만 5,180원</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guide/minimum-wage-2026.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-minimum-wage.png</image:loc>
+      <image:title>최저임금 2026 — 월 215만 6,880원, 수습 3개월은 194만 1,192원</image:title>
+    </image:image>
+  </url>
 </urlset>
