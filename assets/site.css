@@ -464,8 +464,73 @@ td.num, th.num { text-align: right; white-space: nowrap; font-variant-numeric: t
   .inquiry-btn { width: 100%; }
 }
 
+/* ============================================================
+   실무 템플릿 안내 (2026.12.14 추가)
+   계산기 결과를 파일로 관리하려는 사람을 위해, 운영자(몬픽스튜디오)가
+   크몽에서 직접 만드는 엑셀·노션 서식을 안내합니다. 결제는 크몽에서
+   이뤄지고 이 사이트는 결제 정보를 받지 않습니다.
+   ============================================================ */
+.tpl-slot { margin: 26px 0 0; }
+.tpl-card {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius-sm); padding: 20px 22px 14px;
+}
+.tpl-kicker { display: block; font-size: 10px; font-weight: 800; letter-spacing: 0.08em; color: var(--text-3); }
+.tpl-card h2 { margin: 3px 0 0; font-size: 17px; font-weight: 800; letter-spacing: -0.03em; color: var(--text); }
+.tpl-intro { margin: 5px 0 0; font-size: 12.5px; line-height: 1.7; color: var(--text-3); }
+.tpl-list { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: 1fr; }
+@media (min-width: 720px) {
+  .tpl-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; }
+}
+.tpl-item {
+  display: grid; grid-template-columns: 1fr auto; column-gap: 16px; row-gap: 2px;
+  padding: 11px 0; border-top: 1px solid var(--line);
+  text-decoration: none; color: var(--text);
+}
+.tpl-item:hover { text-decoration: none; }
+.tpl-item:hover .tpl-name { color: var(--blue-deep); }
+.tpl-name { font-size: 14.5px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.45; }
+.tpl-desc { font-size: 12.5px; line-height: 1.55; color: var(--text-3); }
+.tpl-price {
+  grid-column: 2; grid-row: 1 / span 2; align-self: center;
+  font-size: 13px; font-weight: 700; color: var(--text-2); white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.tpl-foot {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 8px 14px; flex-wrap: wrap; margin-top: 2px; padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.tpl-all { font-size: 13px; font-weight: 700; color: var(--blue-deep); white-space: nowrap; }
+.tpl-note { font-size: 11.5px; line-height: 1.5; color: var(--text-3); }
+
+/* 가이드 글 하단: 한 상품만 짧게 안내 */
+.tpl-inline { display: flex; align-items: center; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; }
+.tpl-copy { flex: 1 1 340px; min-width: 0; }
+.tpl-copy p { margin: 4px 0 0; font-size: 12.5px; line-height: 1.65; color: var(--text-3); }
+.tpl-copy .tpl-title { font-size: 13.5px; line-height: 1.6; color: var(--text-2); }
+.tpl-copy b { color: var(--text); font-weight: 800; }
+.tpl-actions { flex: 0 0 auto; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.tpl-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 10px 16px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--line-strong); color: var(--text);
+  font-size: 12.5px; font-weight: 700; text-decoration: none; white-space: nowrap;
+}
+.tpl-btn:hover, .tpl-btn:focus-visible { border-color: var(--blue); background: var(--blue-weak); color: var(--blue-deep); text-decoration: none; }
+.tpl-store { font-size: 12.5px; font-weight: 700; color: var(--text-3); white-space: nowrap; }
+.tpl-store:hover { color: var(--text-2); }
+
+@media (max-width: 600px) {
+  .tpl-card { padding: 17px 16px 12px; }
+  .tpl-inline .tpl-actions { width: 100%; align-items: stretch; }
+  .tpl-btn { flex: 1 1 100%; }
+  .tpl-store { flex: 1 1 100%; text-align: center; }
+  .tpl-price { font-size: 12.5px; }
+}
+
 @media print {
-  .site-header, .ad-slot, .cta, .related, .site-footer, .crumbs, .inquiry-slot { display: none !important; }
+  .site-header, .ad-slot, .cta, .related, .site-footer, .crumbs, .inquiry-slot, .tpl-slot { display: none !important; }
   body { background: #fff; }
   .post p, .post li { color: #222; }
 }

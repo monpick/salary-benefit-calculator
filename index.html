@@ -1168,7 +1168,7 @@ body.modal-open { overflow: hidden; }
   .s-ins { background: #9CC4FF !important; }
   .s-tax { background: #FFB020 !important; }
   .site-header, .hero, .ad-slot, .input-column, .actions, .ad-native,
-  .site-footer, .info, .home-about, .mobile-bar, .toast, .filter-tabs, .text-btn, .inquiry-slot,
+  .site-footer, .info, .home-about, .mobile-bar, .toast, .filter-tabs, .text-btn, .inquiry-slot, .tpl,
   .example-note, .skip-link, .modal, .payticker { display: none !important; }
   .layout { display: block; width: 100%; padding: 0; }
   .result-column { width: 100%; }
@@ -1225,6 +1225,47 @@ body.modal-open { overflow: hidden; }
   background: var(--surface-2); border: 1px dashed var(--line-strong); border-radius: 16px;
 }
 .ad-reserve .ad-text { font-size: 11.5px; color: var(--text-3); line-height: 1.5; }
+
+/* ============================================================
+   실무 템플릿 안내 (2026.12.14 추가)
+   계산기 결과 아래에서, 결과를 파일로 관리하려는 사람에게 운영자가
+   크몽에서 직접 만드는 엑셀·노션 서식을 안내합니다. 결제는 크몽에서
+   이뤄지고 이 사이트는 결제 정보를 받지 않습니다.
+   ============================================================ */
+.tpl {
+  margin-top: 14px; padding: 16px 16px 12px;
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: 18px; box-shadow: var(--shadow);
+}
+.tpl-kicker { display: block; font-size: 10px; font-weight: 800; letter-spacing: 0.08em; color: var(--text-3); }
+.tpl h2 { margin: 3px 0 0; font-size: 15px; font-weight: 800; letter-spacing: -0.03em; color: var(--text); }
+.tpl-intro { margin: 4px 0 0; font-size: 11.5px; line-height: 1.6; color: var(--text-3); }
+.tpl-list { list-style: none; margin: 9px 0 0; padding: 0; }
+.tpl-item {
+  display: grid; grid-template-columns: 1fr auto; column-gap: 10px; row-gap: 1px;
+  padding: 8px 0; border-top: 1px solid var(--line);
+  text-decoration: none; color: var(--text);
+}
+.tpl-item:hover .tpl-name { color: var(--blue-deep); }
+.tpl-name { font-size: 13px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.4; }
+.tpl-desc { font-size: 11.5px; line-height: 1.5; color: var(--text-3); }
+.tpl-price {
+  grid-column: 2; grid-row: 1 / span 2; align-self: center;
+  font-size: 12px; font-weight: 700; color: var(--text-2); white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.tpl-foot {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 6px 10px; flex-wrap: wrap; margin-top: 6px; padding-top: 9px;
+  border-top: 1px solid var(--line);
+}
+.tpl-all { font-size: 12px; font-weight: 700; color: var(--blue-deep); white-space: nowrap; }
+.tpl-note { font-size: 10.5px; line-height: 1.5; color: var(--text-3); }
+@media (max-width: 400px) {
+  .tpl { padding: 14px 13px 10px; }
+  .tpl-name { font-size: 12.5px; }
+  .tpl-price { font-size: 11.5px; }
+}
 
 @media (max-width: 960px) {
   .guides-grid { grid-template-columns: 1fr 1fr; }
@@ -2033,6 +2074,49 @@ gtag('config', 'G-3ND611MRX6');
         </button>
       </div>
 
+      <!-- 2026.12.14 추가: 계산기 결과를 엑셀·노션 파일로 관리하려는 방문자를 위한 안내.
+           운영자(몬픽스튜디오)가 크몽에서 판매 중인 서식으로 연결합니다. 결제는 크몽에서만 이뤄지고
+           이 사이트는 결제·배송·개인정보를 받지 않습니다. 가격은 크몽 표시 기준입니다. -->
+      <section class="tpl" aria-labelledby="tplTitle">
+        <span class="tpl-kicker">운영자가 만든 서식</span>
+        <h2 id="tplTitle">계산한 값을 계속 쓰려면</h2>
+        <p class="tpl-intro">월급탐정을 만드는 사람이 엑셀·노션으로 만든 실무 서식입니다. 구매는 크몽에서 하고, 이 사이트는 결제 정보를 받지 않습니다.</p>
+        <ul class="tpl-list">
+          <li>
+            <a class="tpl-item" href="https://kmong.com/gig/895841" target="_blank" rel="noopener noreferrer">
+              <span class="tpl-name">2026 직장인 월급 관리표</span>
+              <span class="tpl-desc">가계부·연말정산·지원금을 엑셀·노션 한 세트로</span>
+              <span class="tpl-price">9,000원</span>
+            </a>
+          </li>
+          <li>
+            <a class="tpl-item" href="https://kmong.com/gig/895919" target="_blank" rel="noopener noreferrer">
+              <span class="tpl-name">1인 가구 자취 생활비 관리표</span>
+              <span class="tpl-desc">공과금·고정비와 냉파 식비까지 한 달 생활비</span>
+              <span class="tpl-price">6,000원</span>
+            </a>
+          </li>
+          <li>
+            <a class="tpl-item" href="https://kmong.com/gig/895924" target="_blank" rel="noopener noreferrer">
+              <span class="tpl-name">부업 마진 정산 엑셀</span>
+              <span class="tpl-desc">스마트스토어·쿠팡 수수료 빼고 남는 마진</span>
+              <span class="tpl-price">9,000원</span>
+            </a>
+          </li>
+          <li>
+            <a class="tpl-item" href="https://kmong.com/gig/895911" target="_blank" rel="noopener noreferrer">
+              <span class="tpl-name">2027 신년 목표 루틴 자산 트래커</span>
+              <span class="tpl-desc">2027년 목표·루틴·자산을 엑셀과 노션에</span>
+              <span class="tpl-price">9,000원</span>
+            </a>
+          </li>
+        </ul>
+        <div class="tpl-foot">
+          <a class="tpl-all" href="https://kmong.com/@%EB%AA%AC%ED%94%BD%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4" target="_blank" rel="noopener noreferrer">몬픽스튜디오 스토어 전체 보기 →</a>
+          <span class="tpl-note">가격은 크몽 표시 기준 · 결제·환불은 크몽 정책</span>
+        </div>
+      </section>
+
       <!-- 결과 하단 광고 슬롯: 애드센스 승인 후 이 aside 안에 <ins class="adsbygoogle" ...> 코드를 넣습니다.
            모바일 첫 화면에는 광고를 두지 않고, 결과를 본 뒤 내려오는 위치에만 배치합니다.
            대출·카드·보험 등 금융상품의 비교·추천·모집으로 읽힐 수 있는 광고는 넣지 않습니다(금소법). -->
@@ -2336,7 +2420,7 @@ gtag('config', 'G-3ND611MRX6');
           <li>위 항목을 합친 연간 절세·혜택 예상액, 결과 복사·PDF 저장·링크 공유</li>
         </ul>
         <h3>누가 운영하나요</h3>
-        <p><b>사업자등록 없이 개인이 정보 제공 목적으로 운영하는 무료 개인 사이트</b>입니다. 회사 업무와 무관하게 개인 시간에 만들고 관리하며, 운영 비용은 향후 페이지에 표시되는 광고 수익으로 충당할 계획입니다. 지금은 실제 광고 없이 자리 표시만 두고 무료로 제공합니다. 유료 상품 판매, 회원가입, 개인정보 수집은 하지 않습니다.</p>
+        <p><b>사업자등록 없이 개인이 정보 제공 목적으로 운영하는 무료 개인 사이트</b>입니다. 회사 업무와 무관하게 개인 시간에 만들고 관리하며, 운영 비용은 향후 페이지에 표시되는 광고 수익으로 충당할 계획입니다. 지금은 실제 광고 없이 자리 표시만 두고 무료로 제공합니다. 계산기와 가이드는 무료이고, 계산한 값을 파일로 관리하려는 사람을 위해 운영자가 직접 만든 엑셀·노션 서식을 크몽에서 함께 안내합니다. 결제·배송·환불은 크몽에서 이뤄지고 이 사이트는 결제 정보를 받지 않습니다. 회원가입과 개인정보 수집은 하지 않습니다.</p>
         <p>요율·법령이 바뀌면 계산식과 안내문을 함께 고칩니다. 계산이 이상하거나 제도가 바뀐 것 같으면 알려 주세요. 확인해서 바로 고칩니다.</p>
         <p class="contact">문의: <a href="mailto:monpick.contact@gmail.com">monpick.contact@gmail.com</a><br>계산식 오류 제보, 개인정보 관련 요청 모두 이 주소로 받습니다.</p>
       </div>
@@ -2348,7 +2432,7 @@ gtag('config', 'G-3ND611MRX6');
         <ul>
           <li><b>세무·법률·금융 자문이 아닙니다.</b> 세무사·변호사·투자자문업자의 조언을 대신하지 않습니다.</li>
           <li><b>금융상품의 중개·모집·권유가 아닙니다.</b> 운영자는 금융소비자보호법상 등록된 금융상품판매업자·중개업자·자문업자가 아니며, 예금·대출·카드·보험·펀드 등 금융상품을 소개하거나 계약 체결을 알선·대리하지 않습니다.</li>
-          <li>특정 금융상품 가입을 권하거나 수수료를 받고 연결해 주지 않습니다. 이 사이트에는 제휴 링크가 없고, 광고 영역은 승인 전 자리 표시입니다.</li>
+          <li>특정 금융상품 가입을 권하거나 수수료를 받고 연결해 주지 않습니다. 금융상품 제휴 링크는 없고, 사이트에서 안내하는 크몽 서식은 운영자가 직접 만들어 파는 상품입니다. 광고 영역은 승인 전 자리 표시입니다.</li>
           <li>계산 결과를 근거로 한 투자·대출·세무 판단과 그 결과에 대해 운영자는 책임지지 않습니다.</li>
           <li>외부 링크(국세청, 공단 등)의 내용과 서비스는 해당 기관이 제공하는 것으로, 운영자가 보증하지 않습니다.</li>
         </ul>
