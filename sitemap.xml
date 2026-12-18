@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/guides.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -168,7 +168,7 @@
   </url>
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/about.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -246,6 +246,16 @@
     <image:image>
       <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-medical-edu.png</image:loc>
       <image:title>의료비·교육비 세액공제 2026 — 총급여 3,000만원이면 병원비 90만원부터, 학원비는 첫 원부터</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guide/housing-subscription-2026.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-housing-subscription.png</image:loc>
+      <image:title>주택청약종합저축 소득공제 2026 — 300만원 넣으면 120만원, 12월 31일까지</image:title>
     </image:image>
   </url>
 </urlset>
