@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/guides.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -168,7 +168,7 @@
   </url>
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/about.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -256,6 +256,16 @@
     <image:image>
       <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-housing-subscription.png</image:loc>
       <image:title>주택청약종합저축 소득공제 2026 — 300만원 넣으면 120만원, 12월 31일까지</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guide/parental-leave-pay-2026.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-parental-leave.png</image:loc>
+      <image:title>육아휴직 급여 2026 — 월 최대 250만원·사후지급금 폐지·6+6 부모육아휴직제</image:title>
     </image:image>
   </url>
 </urlset>
