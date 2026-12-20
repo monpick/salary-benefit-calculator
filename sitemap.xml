@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/guides.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -168,7 +168,7 @@
   </url>
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/about.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -266,6 +266,16 @@
     <image:image>
       <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-parental-leave.png</image:loc>
       <image:title>육아휴직 급여 2026 — 월 최대 250만원·사후지급금 폐지·6+6 부모육아휴직제</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guide/non-taxable-pay-2026.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-non-taxable-pay.png</image:loc>
+      <image:title>비과세 급여 한도 2026 — 식대 20만원·자가운전보조금 20만원·보육수당 자녀 1명당 20만원</image:title>
     </image:image>
   </url>
 </urlset>
