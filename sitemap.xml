@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/guides.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -168,7 +168,7 @@
   </url>
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/about.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -286,6 +286,16 @@
     <image:image>
       <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-early-reemployment.png</image:loc>
       <image:title>조기재취업수당 조건·계산 2026 — 소정급여일수 절반 남기고 재취업, 월 300만원 이상이면 제외</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guide/year-end-tax-2027-changes.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-year-end-tax-2027.png</image:loc>
+      <image:title>2027년 연말정산 달라지는 것 총정리 — 월세 1,400만원·부양가족 300만원·청년 IRP 15%</image:title>
     </image:image>
   </url>
 </urlset>
