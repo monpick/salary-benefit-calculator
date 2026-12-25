@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/guides.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -168,7 +168,7 @@
   </url>
   <url>
     <loc>https://monpick.github.io/salary-benefit-calculator/about.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -316,6 +316,16 @@
     <image:image>
       <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-housing-loan.png</image:loc>
       <image:title>전세대출·주담대 소득공제 2026 — 전세대출 400만원·주담대 2,000만원, 12월 31일 기준</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://monpick.github.io/salary-benefit-calculator/guide/year-end-tax-simplified-2027.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://monpick.github.io/salary-benefit-calculator/og/guide-year-end-schedule-2027.png</image:loc>
+      <image:title>연말정산 간소화 서비스·일정 2027 — 1월 15일 개통, 누락 서류·환급일 총정리</image:title>
     </image:image>
   </url>
 </urlset>
